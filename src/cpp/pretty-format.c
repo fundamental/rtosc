@@ -1357,7 +1357,7 @@ const char* rtosc_skip_next_printed_arg(const char* src, int* skipped,
                 rhssrc += 2;
                 while(isspace(*++rhssrc)) ;
 
-                bool numeric_range  = strchr(numeric_range_types(), lhstype),
+                bool numeric_range  = !!strchr(numeric_range_types(), lhstype),
                      infinite_range = false;
                 const char* endsrc;
                 if(*rhssrc == ']')
